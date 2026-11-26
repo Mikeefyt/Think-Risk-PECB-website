@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
-  title: "About Us | Think Risk International",
+  title: "About Us | Think Risk Training",
   description: "Think Risk International is a PECB Authorized Partner offering online training in business continuity, AI management systems and information security for individuals and teams worldwide.",
   path: '/about',
 });

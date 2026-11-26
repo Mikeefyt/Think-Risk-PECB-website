@@ -18,7 +18,7 @@ export function pageMetadata({ title, description, path }: { title: string; desc
     alternates: { canonical: url },
     openGraph: {
       type: 'website',
-      siteName: 'Think Risk International',
+      siteName: 'Think Risk Training',
       locale: 'en_AU',
       title,
       description,

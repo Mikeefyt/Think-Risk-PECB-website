@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
-  title: "Frequently Asked Questions | Think Risk International",
+  title: "Frequently Asked Questions | Think Risk Training",
   description: "Answers about choosing a PECB course level, self-paced online study, PECB examinations and certification, and sending a training enquiry to Think Risk International.",
   path: '/faqs',
 });

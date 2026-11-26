@@ -6,7 +6,7 @@ import { CourseFinder, FinderProvider } from '@/components/Finder';
 import { pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
-  title: "PECB Training | Think Risk International",
+  title: "Think Risk Training",
   description: "Self-paced online PECB certification training in business continuity, AI management systems and information security, for professionals and teams worldwide.",
   path: '/',
 });

@@ -4,7 +4,7 @@ import { Bento, LevelFilterProvider, LevelToggle } from '@/components/Catalogue'
 import { pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
-  title: "PECB Courses | Think Risk International",
+  title: "PECB Courses | Think Risk Training",
   description: "Self-paced online PECB courses in ISO 22301 business continuity, ISO/IEC 42001 AI management systems and ISO/IEC 27001 information security, with Foundation, Lead Implementer and Lead Auditor levels.",
   path: '/courses',
 });

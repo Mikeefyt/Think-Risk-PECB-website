@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = findCourse((await params).slug);
   if (!c) return {};
   return pageMetadata({
-    title: `${c.standard.code} ${c.level.name} | PECB Training | Think Risk International`,
+    title: `${c.standard.code} ${c.level.name} | Think Risk Training`,
     description: description(c.standard, c.level),
     path: `/courses/${c.id}`,
   });

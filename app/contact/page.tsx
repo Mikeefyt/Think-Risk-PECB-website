@@ -4,7 +4,7 @@ import { EnquiryForm } from '@/components/EnquiryForm';
 import { pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
-  title: "Contact & Training Enquiries | Think Risk International",
+  title: "Contact & Training Enquiries | Think Risk Training",
   description: "Send a PECB training enquiry to Think Risk International. Tell us your goals and we’ll help you find the right course or team training pathway.",
   path: '/contact',
 });

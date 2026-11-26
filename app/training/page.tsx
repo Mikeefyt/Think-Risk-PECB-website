@@ -4,7 +4,7 @@ import { AddButton } from '@/components/plan';
 import { pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
-  title: "Team & Corporate Training | Think Risk International",
+  title: "Team & Corporate Training | Think Risk Training",
   description: "PECB training pathways for teams. Give your people a shared language for risk, governance and assurance with role-based, self-paced online learning.",
   path: '/training',
 });

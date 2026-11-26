@@ -13,7 +13,7 @@ const instrumentSerif = Instrument_Serif({ subsets: ['latin'], weight: '400', st
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: 'PECB Training | Think Risk International',
+  title: 'Think Risk Training',
   icons: { icon: '/assets/favicon.png', apple: '/assets/apple-touch-icon.png' },
 };
 

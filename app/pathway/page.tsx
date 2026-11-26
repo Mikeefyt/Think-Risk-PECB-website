@@ -4,7 +4,7 @@ import { CourseFinder, FinderProvider, PathwayPicker } from '@/components/Finder
 import { pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
-  title: "Certification Pathway | Think Risk International",
+  title: "Certification Pathway | Think Risk Training",
   description: "Plan your PECB certification pathway: choose a standard and level, study online at your own pace, then follow the PECB examination and credential process.",
   path: '/pathway',
 });
