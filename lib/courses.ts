@@ -2,7 +2,7 @@
    the course finder and the course structured data follow. */
 
 export const EMAIL = 'pecb@thinkrisk.com.au';
-export const SITE_URL = 'https://pecb.thinkrisk.com.au';
+export const SITE_URL = 'https://thinkrisktraining.com.au';
 
 export type Market = 'AU' | 'MY' | 'US';
 

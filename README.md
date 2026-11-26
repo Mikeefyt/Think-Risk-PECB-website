@@ -1,7 +1,7 @@
 # Think Risk International – PECB training website
 
 Next.js (App Router, TypeScript) version of the Think Risk PECB training site.
-Live address (planned): https://pecb.thinkrisk.com.au
+Live address (planned): https://thinkrisktraining.com.au (domain without "PECB", per PECB brand guidelines)
 
 ## Run it locally
 
@@ -35,7 +35,7 @@ Course structured data for Google. Old `.html` addresses (e.g. `/about.html`) re
 ## Enquiry emails
 
 The contact form sends enquiries straight to pecb@thinkrisk.com.au through [Resend](https://resend.com),
-with the visitor's address as Reply-To. They are sent from the domain `pecbthinkrisk.com.au`
+with the visitor's address as Reply-To. They are sent from the domain `thinkrisktraining.com.au`
 (verified in Resend; its DKIM and `send`/`rsend` records are in Hostinger DNS), so the company
 email on thinkrisk.com.au (Microsoft 365) is not affected. Settings are environment variables
 (see `.env.example`):
@@ -43,7 +43,7 @@ email on thinkrisk.com.au (Microsoft 365) is not affected. Settings are environm
 | Variable | Example |
 |---|---|
 | `RESEND_API_KEY` | `re_...` (Sending access, never commit it) |
-| `ENQUIRY_FROM` | `enquiries@pecbthinkrisk.com.au` |
+| `ENQUIRY_FROM` | `enquiries@thinkrisktraining.com.au` |
 | `ENQUIRY_TO` | `pecb@thinkrisk.com.au` (default) |
 
 Locally, copy `.env.example` to `.env.local` and fill it in. If sending isn't set up or fails, the form
@@ -56,16 +56,23 @@ per visitor every 10 minutes.
 This site runs as a Node.js app, so it needs a Hostinger plan that supports Node.js web apps
 (check your plan in hPanel; a VPS also works).
 
-1. In hPanel, create a **Node.js web app** for `pecb.thinkrisk.com.au`, connected to this GitHub repo
+1. In hPanel, create a **Node.js web app** for `thinkrisktraining.com.au`, connected to this GitHub repo
    (or upload the files without `node_modules` and `.next`).
 2. Node version: 20 or 22.
 3. Build command: `npm install && npm run build`. Start command: `npm start`
    (`next start` uses the `PORT` that Hostinger provides).
 4. Add the enquiry email environment variables above in the app's settings.
 5. Turn on SSL for the domain.
-6. After going live: submit `https://pecb.thinkrisk.com.au/sitemap.xml` in Google Search Console, test a
+6. After going live: submit `https://thinkrisktraining.com.au/sitemap.xml` in Google Search Console, test a
    course page in Google's Rich Results Test and a page in LinkedIn Post Inspector, and send yourself a
    test enquiry.
+
+## Domain name and PECB branding
+
+PECB's brand guidelines and the Reseller Agreement don't allow "PECB" in a domain name, so the site lives
+at `thinkrisktraining.com.au`. The earlier domain `pecbthinkrisk.com.au` should only redirect here until it
+lapses (auto-renewal is off; it expires 2 Nov 2027). Describing Think Risk as an official PECB partner on
+the site itself is fine; use the logos and wording approved by PECB's marketing team.
 
 ## Still to confirm
 
